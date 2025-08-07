@@ -1,0 +1,82 @@
+/* Estilos básicos para la página de Cristian */
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 20px;
+    background-color: #f0f0f0;
+}
+
+/* Selector de ID para el título */
+#titulo {
+    color: blue;
+    text-align: center;
+    font-size: 30px;
+}
+
+/* Selector de clase para el header */
+header {
+    background-color: lightblue;
+    padding: 20px;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+/* Selector de clase para secciones */
+section {
+    background-color: white;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+}
+
+/* Selector de clase para la imagen */
+.imagen {
+    width: 300px;
+    height: 200px;
+    display: block;
+    margin: 20px auto;
+    border: 3px solid blue;
+    border-radius: 10px;
+}
+
+/* Selector de clase para botones */
+.boton {
+    background-color: green;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+    display: block;
+    margin: 20px auto;
+}
+
+.boton:hover {
+    background-color: darkgreen;
+}
+
+/* Selector de clase para enlaces */
+.enlace {
+    background-color: orange;
+    color: white;
+    text-decoration: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    display: inline-block;
+    margin: 20px auto;
+}
+
+.enlace:hover {
+    background-color: darkorange;
+}
+
+/* Selector de clase para footer */
+footer {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 20px;
+} 
